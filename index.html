@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        /* ESTILOS DE LA TABLA */
+        body { font-family: Arial, sans-serif; padding: 20px; background-color: #f4f4f4; }
+        
+        .vocab-table {
+            width: 100%;
+            max-width: 850px;
+            margin: 0 auto;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        
+        .vocab-table th, .vocab-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+            vertical-align: middle;
+            color: #000000; 
+            font-weight: normal; 
+        }
+        
+        .vocab-table th {
+            background-color: #2c3e50;
+            color: white;
+            text-transform: uppercase;
+            font-size: 13px;
+            letter-spacing: 1px;
+            font-weight: bold; 
+        }
+        
+        .vocab-table tr:nth-child(even) { background-color: #f9f9f9; }
+        .vocab-table tr:hover { background-color: #f1f1f1; }
+
+        /* Columna de Audio central */
+        .col-audio { text-align: center; width: 100px; }
+        .col-english, .col-spanish { width: 40%; }
+
+        /* Estilo para las categorías */
+        .category-header {
+            background-color: #f0f0f0; 
+            color: #000000; 
+            text-align: center; 
+            font-weight: bold !important; 
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-top: 1px solid #ccc; 
+            padding: 10px; 
+            font-size: 12px; 
+        }
+
+        /* Estilo del botón Play */
+        .play-btn {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 36px;
+            height: 36px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.1s, background-color 0.2s;
+        }
+        
+        .play-btn:hover { background-color: #2980b9; transform: scale(1.1); }
+        .play-btn:active { transform: scale(0.95); }
+        .play-btn svg { width: 14px; height: 14px; fill: white; margin-left: 2px; }
+    </style>
+</head>
+<body>
+
+<table class="vocab-table">
+    <thead>
+        <tr>
+            <th class="col-english">English</th>
+            <th class="col-audio">Audio</th>
+            <th class="col-spanish">Español</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan="3" class="category-header">Culture and Stereotypes</td>
+        </tr>
+        <tr>
+            <td>Belief (plural: believes)</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('belief')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>creencia/s</td>
+        </tr>
+        <tr>
+            <td>Believe</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('believe')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>creer</td>
+        </tr>
+        <tr>
+            <td>Ethical</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('ethical')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>ético</td>
+        </tr>
+        <tr>
+            <td>Ethics</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('ethics')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>ética</td>
+        </tr>
+        <tr>
+            <td>Acceptance</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('acceptance')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>aceptación</td>
+        </tr>
+        <tr>
+            <td>Civilisation</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('civilisation')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>civilización</td>
+        </tr>
+        <tr>
+            <td>Misconceptions</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('misconceptions')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>concepto erróneo</td>
+        </tr>
+        <tr>
+            <td>Diversity</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('diversity')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>diversidad</td>
+        </tr>
+        <tr>
+            <td>Race</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('race')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>raza</td>
+        </tr>
+        <tr>
+            <td>Fine arts</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('fine_arts')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>bellas artes</td>
+        </tr>
+        <tr>
+            <td>Cultural shock</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('cultural_shock')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>choque cultural</td>
+        </tr>
+        <tr>
+            <td>Stereotype</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('stereotype')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>estereotipo</td>
+        </tr>
+        <tr>
+            <td>Taboo</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('taboo')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>tabú</td>
+        </tr>
+        <tr>
+            <td>Tradition</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('tradition')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>tradición</td>
+        </tr>
+        <tr>
+            <td>Custom</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('custom')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>costumbre</td>
+        </tr>
+        <tr>
+            <td>Values</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('values')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>valores</td>
+        </tr>
+        <tr>
+            <td>Folklore</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('folklore')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>folclore</td>
+        </tr>
+        <tr>
+            <td>Native</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('native')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>nativo/a</td>
+        </tr>
+
+        <tr>
+            <td colspan="3" class="category-header">Religion</td>
+        </tr>
+        <tr>
+            <td>Bible</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('bible')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Biblia</td>
+        </tr>
+        <tr>
+            <td>Church</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('church')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Iglesia</td>
+        </tr>
+        <tr>
+            <td>Christianism</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('christianism')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Cristianismo</td>
+        </tr>
+        <tr>
+            <td>Catholicism</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('catholicism')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Catolicismo</td>
+        </tr>
+        <tr>
+            <td>Christian</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('christian')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Cristiano</td>
+        </tr>
+        <tr>
+            <td>Catholic</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('catholic')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Católico</td>
+        </tr>
+        <tr>
+            <td>Diversity</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('diversity_rel')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>diversidad</td>
+        </tr>
+        <tr>
+            <td>Devil</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('devil')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Diablo</td>
+        </tr>
+        <tr>
+            <td>Mass</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('mass')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Misa</td>
+        </tr>
+        <tr>
+            <td>Faith</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('faith')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Fe</td>
+        </tr>
+        <tr>
+            <td>God</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('god')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Dios</td>
+        </tr>
+        <tr>
+            <td>Sin</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('sin')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Pecado</td>
+        </tr>
+        <tr>
+            <td>Hell</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('hell')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Infierno</td>
+        </tr>
+        <tr>
+            <td>Heaven</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('heaven')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Cielo</td>
+        </tr>
+        <tr>
+            <td>Saint</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('saint')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Santo</td>
+        </tr>
+        <tr>
+            <td>Pray</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('pray')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Rezar</td>
+        </tr>
+        <tr>
+            <td>Prayer</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('prayer')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>oración</td>
+        </tr>
+        <tr>
+            <td>Muslim</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('muslim')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Musulmán</td>
+        </tr>
+        <tr>
+            <td>Islam</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('islam')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Islam</td>
+        </tr>
+        <tr>
+            <td>Tunic</td>
+            <td class="col-audio"><button class="play-btn" onclick="playAudio('tunic')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td>
+            <td>Túnica</td>
+        </tr>
+    </tbody>
+</table>
+
+<script>
+    function playAudio(fileName) {
+        // Busca el archivo .mp3 en la misma carpeta donde esté este HTML
+        const audio = new Audio(fileName + '.mp3');
+        audio.play().catch(error => {
+            console.error("No se encontró el archivo: " + fileName + ".mp3", error);
+        });
+    }
+</script>
+
+</body>
+</html>
